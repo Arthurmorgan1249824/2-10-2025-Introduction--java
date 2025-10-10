@@ -2,8 +2,8 @@
   "name": "javascriot",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {c:\Users\CIAF-401\Desktop\python
-    "ejercisio-01": "node ejercisios/01-exersice.js"
+  "scripts": {
+    "ejercicio-01": "node ejercisios/01-exersice.js"
   },
   "repository": {
     "type": "git",
